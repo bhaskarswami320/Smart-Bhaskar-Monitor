@@ -1,4 +1,4 @@
-# Smart Study Monitor
+# Smart Bhaskar Monitor
 
 Smart Study Monitor is a real-time, webcam-based study companion that helps you stay focused. It detects common distractions such as phone usage, drowsiness, yawning, and a missing face, then shows on-screen alerts and can play audio reminders.
 
@@ -33,8 +33,8 @@ Smart Study Monitor is a real-time, webcam-based study companion that helps you 
 1. Clone the repository.
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Smart_Study_Monitor.git
-   cd Smart_Study_Monitor
+   git clone https://github.com/YOUR-USERNAME/Smart-Bhaskar-Monitor.git
+   cd Smart-Bhaskar-Monitor
    ```
 
 2. Create and activate a virtual environment (recommended).
@@ -94,7 +94,7 @@ You can also use the on-screen buttons with the mouse.
 ## Project Structure
 
 ```text
-Smart_Study_Monitor/
+Smart-Bhaskar-Monitor/
 ├── app.py                 # Main application
 ├── yolov8n.pt             # YOLOv8 model used for phone detection
 ├── 1.mp3                  # Yawn alert audio
